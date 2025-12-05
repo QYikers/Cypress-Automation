@@ -1,0 +1,10 @@
+# Node.js dependencies
+node_modules/
+.DS_Store
+
+# Cypress Artifacts
+cypress/videos
+cypress/screenshots
+
+# Environment variables
+.env
